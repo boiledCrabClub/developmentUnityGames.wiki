@@ -8,7 +8,8 @@ unity開発のwikiです。学んだこと、取り組んだことをこのwiki�
         * [Qiita マークダウン記法 一覧表・チートシート](https://qiita.com/kamorits/items/6f342da395ad57468ae3)
 ## 目次
 * GitHub
-    * [[GitHubのインストール方法|GitHubのインストール方法]]
+    * [[wikiに画像を挿入する|wikiに画像を挿入する]]
+    * [[issueを使ったタスク管理|issueを使ったタスク管理]]
 * Unity
     * [[Unityのインストール方法|]]
 
