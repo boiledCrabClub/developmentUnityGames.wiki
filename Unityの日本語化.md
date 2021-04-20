@@ -18,5 +18,5 @@
 * 「Languages」をクリック
 ![日本語化６](https://user-images.githubusercontent.com/82881384/115406374-133ca600-a22a-11eb-98ed-7cb0d6de43ac.png)  
 
-* Editer languagesで日本語を選択
+* Editer languagesで日本語を選択  
 日本語化されたのを確認する。
