@@ -1,2 +1,2 @@
 ## インストール手順
-1. 
+* https://store.unity.com/ja#plans-individual> 
