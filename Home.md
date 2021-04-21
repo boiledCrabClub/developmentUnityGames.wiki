@@ -14,6 +14,7 @@ unity開発用のwikiです。学んだこと、取り組んだことをこのwi
 * GitHub
     * [[wikiに画像を挿入する|wikiに画像を挿入する]]
     * [[タスク管理|タスク管理]]
+    * [[issueラベル一覧|issueラベル一覧]]
 * Unity
     * [[Unityのインストール方法|Unityのインストール方法]]
     * [[Unityの日本語化|Unityの日本語化]]
