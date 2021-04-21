@@ -6,6 +6,8 @@ unity開発用のwikiです。学んだこと、取り組んだことをこのwi
 * Markdownで書けます。
     * 参考
         * [Qiita マークダウン記法 一覧表・チートシート](https://qiita.com/kamorits/items/6f342da395ad57468ae3)
+* ページにリンクするには、`[タイトル名](タイトル名またはURL)`と入力。
+
 ## 目次
 * GitHub
     * [[wikiに画像を挿入する|wikiに画像を挿入する]]
