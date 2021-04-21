@@ -15,6 +15,9 @@ GitHubでは、`project`、`issue`、`milestone`を活用してタスク管理�
 
 1. Add a columnを押下して、columnを作成  
    columnは`To Do`、`Doing`、`Done`を作成するのが無難。
+     
+   完成イメージ
+   ![image](https://user-images.githubusercontent.com/82881384/115496259-43288f80-a2a4-11eb-8306-75025a3c45cb.png)
 
 # 参考
 [新入社員におくるGitHubでのプロジェクト管理の初歩](https://qiita.com/gumimin/items/63dcb36d4730213bd63a)
